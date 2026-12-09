@@ -1,0 +1,93 @@
+{
+  "model_architecture": "EfficientNet-B0 (Video-Robust v2)",
+  "augmentations": [
+    "H.264/H.265 JPEG compression simulation (quality 30-75, 4:2:0 subsampling)",
+    "YCbCr chroma subsampling (4:2:0 downscale/upscale)",
+    "CMOS sensor Gaussian noise (sigma 2-8)",
+    "Motion blur simulation (Gaussian, sigma 0.3-1.5)",
+    "ISP color temperature random shift (R/B channel \u00b110%)",
+    "ColorJitter brightness/contrast/saturation/hue"
+  ],
+  "training_duration_seconds": 529.6,
+  "per_class_analysis": {
+    "real_class_accuracy": 0.6267,
+    "real_class_mean_ai_prob": 0.4583,
+    "ai_class_accuracy": 0.68,
+    "ai_class_mean_ai_prob": 0.6262
+  },
+  "test_evaluation": {
+    "accuracy": 0.6533,
+    "precision": 0.6456,
+    "recall": 0.68,
+    "f1_score": 0.6623,
+    "roc_auc": 0.6823,
+    "confusion_matrix": [
+      [
+        47,
+        28
+      ],
+      [
+        24,
+        51
+      ]
+    ]
+  },
+  "training_history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.4223,
+      "train_acc": 0.8157,
+      "val_loss": 0.5662,
+      "val_acc": 0.7467
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.4148,
+      "train_acc": 0.8071,
+      "val_loss": 0.5695,
+      "val_acc": 0.7133
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.383,
+      "train_acc": 0.83,
+      "val_loss": 0.5834,
+      "val_acc": 0.7267
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.3896,
+      "train_acc": 0.8129,
+      "val_loss": 0.5906,
+      "val_acc": 0.72
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.3885,
+      "train_acc": 0.8286,
+      "val_loss": 0.5989,
+      "val_acc": 0.74
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.3493,
+      "train_acc": 0.84,
+      "val_loss": 0.5979,
+      "val_acc": 0.72
+    },
+    {
+      "epoch": 7,
+      "train_loss": 0.3376,
+      "train_acc": 0.8514,
+      "val_loss": 0.6019,
+      "val_acc": 0.7467
+    },
+    {
+      "epoch": 8,
+      "train_loss": 0.3523,
+      "train_acc": 0.8471,
+      "val_loss": 0.5939,
+      "val_acc": 0.7467
+    }
+  ]
+}

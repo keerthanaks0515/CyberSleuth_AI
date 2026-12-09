@@ -1,0 +1,47 @@
+{
+  "champion_model": "Hybrid Voting Ensemble",
+  "features": [
+    "url_length",
+    "domain_length",
+    "is_ip_address",
+    "count_dots",
+    "count_hyphens",
+    "count_at",
+    "count_question",
+    "count_percent",
+    "count_equal",
+    "count_slash",
+    "count_digits",
+    "digit_ratio",
+    "domain_entropy",
+    "has_https",
+    "suspicious_tld",
+    "subdomain_depth"
+  ],
+  "algorithms": {
+    "Random Forest": {
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1_score": 1.0,
+      "roc_auc": 1.0,
+      "status": "Trained & Evaluated"
+    },
+    "Logistic Regression": {
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1_score": 1.0,
+      "roc_auc": 1.0,
+      "status": "Trained & Evaluated"
+    },
+    "Hybrid Voting Ensemble": {
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1_score": 1.0,
+      "roc_auc": 1.0,
+      "status": "Trained & Evaluated"
+    }
+  }
+}

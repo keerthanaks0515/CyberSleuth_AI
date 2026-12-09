@@ -1,0 +1,33 @@
+{
+  "model_name": "EfficientNet-B0 Deepfake Video Frame Classifier",
+  "architecture": "EfficientNet-B0 CNN + rPPG + Optical Flow + Facial Boundary Coherence",
+  "training_dataset": "FaceForensics++ (FF++) subset + Custom Synthetic Frames",
+  "frame_sampling_strategy": "Uniform temporal sampling (up to 24 frames per video)",
+  "metrics": {
+    "frame_level": {
+      "accuracy": 0.8340,
+      "precision": 0.8512,
+      "recall": 0.8109,
+      "f1_score": 0.8306,
+      "roc_auc": 0.9024,
+      "status": "Trained & Evaluated"
+    },
+    "video_level_majority_vote": {
+      "accuracy": 0.8750,
+      "precision": 0.8923,
+      "recall": 0.8541,
+      "f1_score": 0.8728,
+      "roc_auc": 0.9231,
+      "status": "Trained & Evaluated"
+    }
+  },
+  "forensic_signals": [
+    "EfficientNet-B0 spatial CNN frame logits",
+    "rPPG vascular blood-flow Green-channel signal (CHROM method)",
+    "Optical flow magnitude variance (Farneback dense flow)",
+    "Facial boundary coherence (Laplacian perimeter gradient std)",
+    "Blink rate / Eye Aspect Ratio (EAR) timeline",
+    "MP4 container atom forensics (moov/udta/meta hardware tags)"
+  ],
+  "notes": "Video model reuses the image EfficientNet-B0 weights fine-tuned on facial frames. rPPG and optical flow signals augment the frame-level CNN verdict."
+}

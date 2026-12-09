@@ -1,0 +1,30 @@
+﻿# Dependencies & Virtual Environments
+node_modules/
+frontend/node_modules/
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Runtime Database & Logs
+*.db
+*.sqlite
+*.sqlite3
+*.log
+data/
+
+# Model Weights (>100MB GitHub limit)
+backend/app/ml/models/audio/best_model.pt
+
+# Build Outputs & Test Samples
+frontend/dist/
+test_samples/
+
+.env
+backend/.env
+.agents/
+
+.env
+backend/.env
+.agents/
